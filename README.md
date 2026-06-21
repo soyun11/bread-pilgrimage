@@ -196,8 +196,6 @@ function getDistance(pos1, pos2) {
 |---|---|
 | ![fav](./screenshots/03-favorites.png) | ![review](./screenshots/04-review-write.png) |
 
-[전체 데모 영상 보기](여기에_링크_입력)
-
 ## How to Run
 
 <details>
