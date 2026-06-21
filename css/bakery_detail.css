@@ -1,0 +1,159 @@
+/* =====================================================
+   bakery_detail.css — 빵집 상세 페이지 스타일
+   ===================================================== */
+
+/* #1 [추가] 전체 배경톤 index.css와 일치 */
+body {
+    background-color: #fffdf9;
+    font-family: "Noto Sans KR", sans-serif;
+    color: #333;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* #2 [공통 보완] Header 색상 통일 */
+.navbar {
+    background-color: #f5b041;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+.nav-link {
+    color: #fff !important;
+    font-weight: 600;
+}
+.navbar-nav {
+    flex-direction: row !important;
+    gap: 1rem;
+}
+
+/* #3 [보완] breadcrumb 시각적 강조 */
+.breadcrumb {
+    background-color: transparent;
+    padding-left: 0;
+}
+.breadcrumb a {
+    color: #f5b041;
+    font-weight: 500;
+}
+
+/* #4 [보완] bakery info 영역 정리 */
+.bakery-img {
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    width: 100%;
+}
+.bakery-info h2 {
+    font-weight: 700;
+    margin-top: 0.5rem;
+    color: #2f2f2f;
+}
+.bakery-info p {
+    margin: 0.4rem 0;
+    color: #555;
+}
+
+/* #5 [추가] 즐겨찾기 버튼 */
+.favorite-btn {
+    background: none;
+    border: none;
+    color: #f5b041;
+    cursor: pointer;
+}
+
+/* #6 [보완] 버튼 스타일 index.css와 통일 */
+.btn-outline-secondary {
+    border-color: #f5b041;
+    color: #f5b041;
+    font-weight: 600;
+    border-radius: 20px;
+    transition: all 0.2s;
+}
+.btn-outline-secondary:hover {
+    background-color: #f5b041;
+    color: #fff;
+}
+
+/* #7 [보완] 리뷰 카드 디자인 */
+.review-card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1rem;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    position: relative;
+    transition: 0.2s ease;
+}
+.review-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.review-user {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #333;
+}
+
+/* #8 [보완] 리뷰 액션 버튼 */
+.review-actions {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+.review-actions i {
+    cursor: pointer;
+    color: #aaa;
+    transition: 0.2s;
+}
+.review-actions i:hover {
+    color: #f5b041;
+}
+
+/* #9 [보완] 리뷰 작성 버튼 (반응형용 flex) */
+.btn-write-review {
+    background-color: #f5b041;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 20px;
+    padding: 6px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: 0.2s;
+}
+.btn-write-review:hover {
+    background-color: #f3c974;
+}
+
+/* #10 [보완] footer 통일 */
+footer {
+    text-align: center;
+    padding: 1rem;
+    color: #777;
+    font-size: 0.9rem;
+    border-top: 1px solid #eee;
+    background-color: #fffdf9;
+}
+
+/* #11 [추가] 반응형 웹 구현 – UI 설계서는 고정형 */
+@media (max-width: 768px) {
+    .bakery-info {
+        margin-top: 1rem;
+        text-align: center;
+    }
+    .btn-write-review {
+        width: 100%;
+        justify-content: center;
+    }
+}

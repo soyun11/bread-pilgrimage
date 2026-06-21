@@ -1,0 +1,113 @@
+/* ==========================================================
+   favorites.css — 빵지순례 즐겨찾기 페이지 스타일
+   ========================================================== */
+
+/* #1 [보완] 전체 배경/폰트 — index.php와 동일한 톤 */
+body {
+  background-color: #fffdf9;
+  font-family: "Noto Sans KR", sans-serif;
+  color: #333;
+  margin: 0;
+}
+
+/* -------------------------------
+   2. 헤더 & 네비게이션
+-------------------------------- */
+.navbar {
+  background-color: #f5b041;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+.nav-link {
+  color: #fff !important;
+  font-weight: 600;
+}
+.navbar-nav {
+  flex-direction: row !important;
+  gap: 1rem;
+}
+
+/* #2 [보완] 상단 헤더 영역 스타일 추가 */
+header {
+  background-color: #f5b041;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+header h1 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+/* -------------------------------
+   3. 즐겨찾기 카드
+-------------------------------- */
+/* #3 [보완] 카드 디자인 index.css와 통일 */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* #4 [추가] 빈 목록 안내문 */
+.empty-text {
+  text-align: center;
+  margin-top: 2rem;
+  color: #888;
+}
+
+/* -------------------------------
+   4. 버튼 스타일
+-------------------------------- */
+/* #5 [보완] 색상 톤 통일 */
+.btn-outline-warning {
+  border-color: #f5b041;
+  color: #f5b041;
+  font-weight: 600;
+  border-radius: 20px;
+}
+.btn-outline-warning:hover {
+  background-color: #f5b041;
+  color: #fff;
+}
+
+.btn-outline-danger {
+  border-radius: 20px;
+}
+
+
+/* #6 [보완] 카드 이미지와 높이 균일화 */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+/* #7 [추가] 카드 높이 통일 및 행 간격 자동 조정 */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* #8 [삭제/대체] 이전의 @media 반응형 수동 크기 조정 삭제 — Bootstrap Grid로 대체 */
